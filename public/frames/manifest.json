@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "count": 0,
+  "start": 1,
+  "pad": 4,
+  "pattern": "frame_{index}.webp",
+  "fit": "contain",
+  "note": "برای فعال‌سازی سکانس رندرهای سه‌بعدی WebP، فایل‌های frame_0001.webp تا پایان را در همین پوشه قرار دهید، count را برابر تعداد فریم‌ها بگذارید و enabled را true کنید."
+}
